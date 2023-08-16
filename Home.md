@@ -32,7 +32,7 @@ source code control ที่เลือกใช้คือ git <br>
 16.โปรแกรมติดตั้งจะถามว่าคำสั่ง git pull ควรทำอย่างไร แนะนำให้ใช้ตัวเลือกเริ่มต้น เว้นแต่คุณจะต้องเปลี่ยนลักษณะการทำงานโดยเฉพาะ จากนั้นให้กด Next <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-pull-behavior-in-git.jpg) <br>
 17.ถัดไป คุณควรเลือก credential helpers ที่จะใช้ Git ใช้ credential helpers เพื่อดึงข้อมูลหรือบันทึกข้อมูลประจำตัว แนะนำให้เลือกตัวเลือกเริ่มต้นแล้วกด Next <br>
-https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-a-credential-manager-for-git.jpg <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-a-credential-manager-for-git.jpg) <br>
 18.ตัวเลือกการปรับแต่งเพิ่มเติม แนะนำให้ใช้ตัวเลือกเริ่มต้น อย่างไรก็ตามขั้นตอนนี้จะช่วยให้คุณตัดสินใจได้ว่าต้องการเปิดใช้งานตัวเลือกพิเศษใด หากคุณใช้ลิงก์สัญลักษณ์ ซึ่งเปรียบเสมือนทางลัดสำหรับบรรทัดคำสั่ง ให้ติ๊กถูกในช่อง จากนั้นให้กด Next <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/09/configure-extra-options-in-git.jpg) <br>
 19.Git อาจเสนอให้คุณติดตั้งฟีเจอร์ใหม่ๆ แนะนำให้ปล่อยว่างไว้ แล้วกด next <br>
