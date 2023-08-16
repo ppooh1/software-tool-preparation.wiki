@@ -10,3 +10,16 @@ source code control ที่เลือกใช้คือ git <br>
 5.ตรวจสอบ GNU General Public License และเมื่อคุณพร้อมที่จะติดตั้ง ให้คลิก Next <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/read-and-accept-git-license-agreement.png) <br>
 6.โปรแกรมติดตั้งจะขอตำแหน่งการติดตั้งจากคุณ เมื่อเลือกตำแหน่งที่จะติดตั้งได้แล้วให้คลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/select-git-installation-location.png) <br>
+7.หน้าจอการเลือกส่วนประกอบจะปรากฏขึ้น ปล่อยให้เป็นค่าเริ่มต้น เว้นแต่คุณจะมีความจำเป็นเฉพาะในการเปลี่ยนแปลงจากนั้นคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/git-installation-component-selection-screen.png) <br>
+8.โปรแกรมติดตั้งจะเสนอให้สร้างโฟลเดอร์เมนูเริ่ม จากนั้นคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/select-git-start-folder-shortcuts.png) <br>
+9.เลือกโปรแกรมแก้ไขข้อความที่คุณต้องการใช้กับ Git เลื่อนเมนูลงจากนั้นเลือก Notepad++ (หรือโปรแกรมแก้ไขข้อความใดก็ได้ที่คุณต้องการ) จากนั้นคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/select-text-editor-notepad-windows.png) <br>
+10.ขั้นตอนต่อไปให้คุณเลือกชื่ออื่นสำหรับสาขาเริ่มต้นของคุณ ค่าเริ่มต้นคือ 'Master' เว้นแต่ว่าคุณกำลังทำงานในทีมที่ต้องใช้ชื่ออื่น ให้ออกจากตัวเลือกเริ่มต้นจากนั้นคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-the-initial-branch-name-in-git.jpg) <br>
+11.
+
+
+
