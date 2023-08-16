@@ -9,4 +9,4 @@ source code control ที่เลือกใช้คือ git <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/start-git-installation-process-windows.png) <br>
 5.ตรวจสอบ GNU General Public License และเมื่อคุณพร้อมที่จะติดตั้ง ให้คลิก Next <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/read-and-accept-git-license-agreement.png) <br>
-6.โปรแกรมติดตั้งจะขอตำแหน่งการติดตั้งจากคุณ จะปล่อยให้เป็นค่าเริ่มต้นหรือเปลี่ยนตำแหน่งการติดตั้งแต่ก็ได้ เมื่อเลือกได้แล้วให้คลิก Next <br>
+6.โปรแกรมติดตั้งจะขอตำแหน่งการติดตั้งจากคุณ เมื่อเลือกตำแหน่งที่จะติดตั้งได้แล้วให้คลิก Next <br>
