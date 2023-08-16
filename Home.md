@@ -1,4 +1,4 @@
-source code control ที่เลือกใช้คือ git
+source code control ที่เลือกใช้คือ git <br>
 วิธีการติดตั้ง git <br>
 1.ไปที่ https://git-scm.com/downloads <br>
 2.กด downloads สำหรับ windows <br>
