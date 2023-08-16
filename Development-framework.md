@@ -2,7 +2,7 @@ development framework ที่เลือกใช้คือ vue.js <br>
 วิธีการติดตั้ง <br>
 1.ให้ทำการติดตั้ง node.js ก่อน โดยเข้าไปโหลดที่ https://nodejs.org/en <br>
 2.เมื่อทำการติดตั้ง node.js เสร็จแล้ว ให้พิมพ์คำสั่ง npm create vue@latest บน terminal จากนั้นกด enter <br>
-3.จากนั้นตัว terminal จะถามว่าต้องการ install package ไหมโดยให้ตอบ y
+3.จากนั้นตัว terminal จะถามว่าต้องการ install package ไหม โดยให้ตอบ y
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/a5d89993-0347-434a-aa2f-8e095f08fd24) <br>
 4.เมื่อ install package เสร็จแล้ว terminal จะให้เรากรอกข้อมูลและเพิ่ม library ต่างๆ <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/9dfef87b-c85c-4ad6-be13-4cfb1ec47ed9) <br>
