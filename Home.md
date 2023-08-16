@@ -19,7 +19,12 @@ source code control ที่เลือกใช้คือ git <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/select-text-editor-notepad-windows.png) <br>
 10.ขั้นตอนต่อไปให้คุณเลือกชื่ออื่นสำหรับสาขาเริ่มต้นของคุณ ค่าเริ่มต้นคือ 'Master' เว้นแต่ว่าคุณกำลังทำงานในทีมที่ต้องใช้ชื่ออื่น ให้ออกจากตัวเลือกเริ่มต้นจากนั้นคลิก Next <br>
 ![](https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-the-initial-branch-name-in-git.jpg) <br>
-11.
+11.ขั้นตอนการติดตั้งนี้อนุญาตให้คุณเปลี่ยน PATH environment PATH เป็นชุดเริ่มต้นของไดเร็กทอรีที่รวมไว้เมื่อคุณเรียกใช้คำสั่งจากบรรทัดรับคำสั่ง แนะนำให้ปล่อยไว้ตรงกลาง แล้วคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/adjust-git-path-enviorment.png) <br>
+12.โปรแกรมติดตั้งจะถามว่า client SSH ใดที่คุณต้องการให้ Git ใช้ Git มาพร้อมกับ client SSH ของตัวเองอยู่แล้ว ดังนั้นหากคุณไม่ต้องการ client เฉพาะ ให้เลือกเริ่มต้นแล้วคลิก Next <br>
+![](https://phoenixnap.com/kb/wp-content/uploads/2020/01/choose-a-git-ssh-client.jpg) <br>
+
+
 
 
 
