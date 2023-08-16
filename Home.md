@@ -1,5 +1,5 @@
 source code control ที่เลือกใช้คือ git
-วิธีการติดตั้ง git
+วิธีการติดตั้ง git <br>
 1.ไปที่ https://git-scm.com/downloads
 2.กด downloads สำหรับ windows
 ![](https://phoenixnap.com/kb/wp-content/uploads/2021/04/download-git-for-windows.png)
