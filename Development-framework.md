@@ -11,7 +11,7 @@ development framework ที่เลือกใช้คือ vue.js <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/4bd7c6ba-a89f-41d5-b47b-d3b751a2d1a5) <br>
 6.เมื่อรันชุดคำสั่งเสร็จแล้ว terminal จะแสดงผลดังรูป <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/5781b985-f8db-41cd-8774-901954dbf73a) <br>
-7.ให้กดเข้าไปที่ link ของ local เมื่อกดเข้าไปแล้วขึ้่นรูปภาพดังรูปแสดงว่า vue.js พร้อมใช้งานแล้ว <br>
+7.ให้กดเข้าไปที่ link ของ local เมื่อกดเข้าไปแล้วขึ้นรูปภาพดังรูปแสดงว่า vue.js พร้อมใช้งานแล้ว <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/064ae168-b4b5-423c-91f3-91330f0bbca7)
 
 
