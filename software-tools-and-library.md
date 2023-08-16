@@ -6,7 +6,7 @@ software tools ที่เลือกใช้คือ visual studio code <br
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/19002311-e58b-49bc-b828-a9c7576c3a2a) <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/6a060f96-9d68-458c-aa56-ff24a600f75c) <br>
 3.ให้ดับเบิ้ลคลิกที่ตัว setup จากนั้นจะเด้งหน้าต่างมา <br>
-4.ให้เลือก agree แล้วกด next <br>
+4.ให้เลือก accept แล้วกด next <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/353c1393-f407-494f-aec4-5962b53b217a) <br>
 5.ให้เลือกตำแหน่งที่ตั้งไฟล์ แล้วกด next <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/fc261a55-bad9-4d32-9e03-885afb9bc7bc) <br>
