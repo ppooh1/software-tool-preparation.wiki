@@ -23,7 +23,10 @@ Library ที่เลือกใช้คือ vue rounter <br>
 วิธีการติดตั้ง <br>
 1.ติดตั้งจาก vue.js โดยเมื่อทำการ install package เสร็จแล้ว จะให้เราเลือก library เพิ่มเติม ให้เราติ๊กถูกที่ vue router <br>
 ![](https://user-images.githubusercontent.com/109036814/261061297-9dfef87b-c85c-4ad6-be13-4cfb1ec47ed9.png) <br>
-
+2.ติดตั้งจากการรันคำสั่ง npm install vue-router@4 บน terminal <br>
+![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/fb54c2fe-e889-4516-81f2-c69164565353) <br>
+3.ให้เปิดไฟล์ package.json แล้วดูหัวข้อ dependencies หากมี vue-rounter อยู่ในนั้น หมายความว่าติดตั้งสำเร็จแล้ว <br>
+![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/55b72838-1f7d-4d6f-9fc3-d6d94bd3a74b) <br>
 
 
 
