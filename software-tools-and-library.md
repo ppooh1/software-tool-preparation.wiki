@@ -21,7 +21,8 @@ software tools ที่เลือกใช้คือ visual studio code <br
 10.vscode พร้อมใช้งานแล้ว <br>
 Library ที่เลือกใช้คือ vue rounter <br>
 วิธีการติดตั้ง <br>
-1.
+1.ติดตั้งจาก vue.js โดยเมื่อทำการ install package เสร็จแล้ว จะให้เราเลือก library เพิ่มเติม ให้เราติ๊กถูกที่ vue router <br>
+![](https://user-images.githubusercontent.com/109036814/261061297-9dfef87b-c85c-4ad6-be13-4cfb1ec47ed9.png) <br>
 
 
 
