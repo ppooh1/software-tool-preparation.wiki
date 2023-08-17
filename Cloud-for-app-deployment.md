@@ -14,6 +14,7 @@ cloud for app deployment ที่เลือกใช้คือ github pages
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/bb54ef8a-8544-4e59-955f-9b98b3606b16) <br>
 7.จากนั้นให้นำชื่อ repository ของเราไปใส่ใน tab url เช่น ppooh1.github.io เมื่อนำไปใส่ใน tab url ถ้าขึ้นรูปภาพดังรูป หมายความว่า github pages พร้อมใช้งานแล้ว <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/0afd9c12-4307-479a-a3a3-39d21785be29) <br>
-
+8.ตัวอย่างเมื่อนำ url ไปเปิดแล้วขึ้นรูปในลักษณะนี้ หมายความว่า github pages ไม่สามารถใช้งานได้ <br>
+![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/00618558-aef5-4b78-b75e-210aace96401) <br>
 
 
