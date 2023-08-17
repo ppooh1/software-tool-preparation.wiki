@@ -18,8 +18,10 @@ software tools ที่เลือกใช้คือ visual studio code <br
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/dbe1886b-8c9a-4073-8a0c-480268e7dfdf) <br>
 9.เมื่อขึ้นหน้าต่างดังรูปหมายความว่า vscode ดาวน์โหลดเสร็จแล้ว ให้กด finish <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/f83b1ea2-c99f-44fb-9555-ebee5cccb837) <br>
-10.vscode พร้อมใช้งานแล้ว
-
+10.vscode พร้อมใช้งานแล้ว <br>
+Library ที่เลือกใช้คือ vue rounter <br>
+วิธีการติดตั้ง <br>
+1.
 
 
 
